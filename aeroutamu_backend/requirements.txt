@@ -1,0 +1,11 @@
+Django==4.2.0
+djangorestframework==3.14.0
+channels==4.0.0
+channels-redis==4.1.0
+daphne==4.0.0
+redis>=4.5.3
+qrcode==7.4.2
+Pillow==9.5.0
+django-cors-headers==4.0.0
+python-decouple==3.8
+django-filter==23.2
